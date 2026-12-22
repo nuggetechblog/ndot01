@@ -2,6 +2,8 @@
 
 ![NDOT-01 preview](preview.png)
 
+Disclaimer: This tool was developed entirely by Gemini. The user is solely responsible for providing direction and guidance.
+
 A Nothing-inspired watchface for the Pebble 2 Duo (`flint`, 144x168, black &
 white): NDot-style dot-matrix numerals and a configurable Glyph strip. It
 also builds for the other 144x168 rectangular Pebbles with health
