@@ -1,0 +1,50 @@
+{
+  "author": "Mike (Tech Nugget)",
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
+  },
+  "keywords": [
+    "pebble-app",
+    "watchface"
+  ],
+  "name": "ndot-01",
+  "pebble": {
+    "capabilities": [
+      "configurable",
+      "health"
+    ],
+    "displayName": "NDOT-01",
+    "enableMultiJS": true,
+    "messageKeys": [
+      "Invert",
+      "ShowSteps",
+      "GlyphMode",
+      "StepGoal",
+      "ActiveGoal",
+      "SleepGoal"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "png",
+          "name": "IMAGE_MENU_ICON",
+          "file": "menu-icon.png",
+          "menuIcon": true
+        }
+      ]
+    },
+    "sdkVersion": "3",
+    "targetPlatforms": [
+      "basalt",
+      "diorite",
+      "flint"
+    ],
+    "uuid": "251351fc-1ddb-4a7f-819a-13ff952e9a62",
+    "watchapp": {
+      "watchface": true
+    }
+  },
+  "private": true,
+  "version": "1.4.1",
+  "license": "MIT"
+}
